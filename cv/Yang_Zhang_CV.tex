@@ -119,7 +119,7 @@
   \item Contributed to a live platform that runs four challenges a year and scores only predictions submitted before a trial's results became public; released a training set and two time-stamped test benchmarks (Winter 2025 and Summer 2025).
   \item Contributed to the automated decontamination pipeline (temporal filters, iterative LLM web search, expert review); a manual audit found no pre-cutoff results for 49 of 50 sampled trials.
 \end{itemize}
-\project{DeepImagine: counterfactual imagination for clinical-trial prediction}{arXiv 2026, under review at ICLR 2027}
+\project{DeepImagine: counterfactual imagination for clinical-trial prediction}{arXiv 2026}
 \begin{itemize}
   \item Predicts a target trial's outcome from a historical trial by changing one differing factor at a time (enrollment, study arm, outcome measure); with seven anchors, lifts GPT-5 from 72.4 (RAG) to 79.0 macro-F1 on 701 CT Open questions.
   \item Contributed to per-factor Gemma-3-12B specialists trained on natural counterfactuals from 14,000 trials with GPT-5 reasoning traces; the trained system reaches 78.7 macro-F1, above all ten conventional and clinical predictors.
@@ -133,8 +133,8 @@
 \end{itemize}
 
 \vspace{3pt}
-\entry{Efficient LLM serving (collaboration with Prof.\ Juncheng Yang's group, Harvard University)}{2026}
-      {Downshift: workload-adaptive LLM serving with dynamic KV precision}{arXiv 2026; co-first author}
+\entryone{Efficient LLM serving (collaboration with Prof.\ Juncheng Yang's group, Harvard University)}{2026}
+\project{Downshift: workload-adaptive LLM serving with dynamic KV precision}{In submission to OSDI 2027; co-first author}
 \begin{itemize}
   \item Proposed the core idea: store each request's KV cache in a nested INT8 format whose high-order bits already form valid INT4 and 2-bit codes, so the engine can demote running requests in place within one decode step under memory pressure instead of preempting them.
   \item Implemented on vLLM with a mixed-precision attention kernel under one CUDA graph; across five models and three workloads on RTX PRO 6000, H100 and H200, cuts latency-SLO misses by 54\% vs.\ static FP8 KV and 89\% vs.\ BF16 KV.
@@ -166,13 +166,13 @@
 \pubgroup{Under review and preprints}
 \pubentry{arXiv 2026}{Downshift: Workload-Adaptive LLM Serving with Dynamic KV Precision}
   {Tianle Zhou*, \me*, Tianyu Wu*, Zhuohan Wang*, William Nixon, Zhaoyuan Su, Juncheng Yang.}
-  {arXiv preprint, 2026; under review at the USENIX Symposium on Operating Systems Design and Implementation (OSDI) 2027. \lk{https://arxiv.org/pdf/2612.18060}{pdf}}
+  {arXiv preprint, 2026; in submission to the USENIX Symposium on Operating Systems Design and Implementation (OSDI) 2027. \lk{https://arxiv.org/pdf/2612.18060}{pdf}}
 \pubentry{arXiv 2026}{LoopKV: Loop-Aware KV Cache Compression for Serving Looped Transformers}
   {Tianle Zhou*, \me*, Tianyu Wu*, Zhuohan Wang*, William Nixon, Juncheng Yang.}
   {arXiv preprint, 2026. \lk{https://arxiv.org/pdf/2611.04137}{pdf}}
 \pubentry{arXiv 2026}{DeepImagine: Clinical Trial Outcome Prediction via Stepwise Local Counterfactual Imaginations}
   {Youze Zheng, Jianyou Wang, Yuhan Chen, Matthew Feng, Longtian Bao, Hanyuan Zhang, \me, Maxim Khan, Aditya K.\ Sehgal, Christopher D.\ Rosin, Umber Dube, Ramamohan Paturi.}
-  {arXiv preprint, 2026; under review at ICLR 2027. \lk{https://arxiv.org/pdf/2604.23054}{pdf} \lk{https://github.com/deepimagine-counterfactual/DeepImagine}{Code}}
+  {arXiv preprint, 2026. \lk{https://arxiv.org/pdf/2604.23054}{pdf} \lk{https://github.com/deepimagine-counterfactual/DeepImagine}{Code}}
 \pubentry{arXiv 2026}{Question Begets Question: Self-Evolving Curriculum for Reinforcement Fine-Tuning on Competition Mathematics}
   {Longtian Bao*, Jianyou Wang*, \me*, Youze Zheng*, Ramamohan Paturi.}
   {arXiv preprint, 2026. \lk{https://arxiv.org/pdf/2608.01522}{pdf}}

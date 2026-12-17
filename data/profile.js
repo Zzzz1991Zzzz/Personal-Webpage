@@ -68,7 +68,7 @@ window.profileData = {
       authors: "Tianle&nbsp;Zhou*, <strong>Yang&nbsp;Zhang*</strong>, Tianyu&nbsp;Wu*, Zhuohan&nbsp;Wang*, William&nbsp;Nixon, Zhaoyuan&nbsp;Su, Juncheng&nbsp;Yang",
       venue: "arXiv 2026 · In submission to OSDI 2027",
       award: null,
-      thumb: { src: "assets/pubs/downshift.png", alt: "Plots: under bursty Azure code and BurstGPT traffic, stock vLLM with FP8 KV preempts requests and overshoots the TPOT SLO, while Downshift has zero preemptions, holds TPOT at the SLO, and sits on the quality vs. SLO-violation Pareto frontier", width: 1201, height: 511 },
+      thumb: { src: "assets/pubs/downshift.png", alt: "Plot: concurrent requests within the SLO against KV bits per value; fixed datatypes (BF16, FP8, INT4, K4V2) sit below either the KV-memory limit or the TPOT limit, and a dynamic mixed-precision method can reach the point where the two meet", width: 1199, height: 599 },
       tldr: "Store each request's KV cache in a nested INT8 format whose high-order bits already form valid INT4 and 2-bit codes, so a vLLM-based engine can demote running requests in place within one decode step when memory runs short instead of preempting them; across five models, three workloads and three GPUs this cuts latency-SLO misses by 54% vs. static FP8 KV and 89% vs. BF16 KV.",
       paper: "https://arxiv.org/pdf/2612.18060",
       website: null,
